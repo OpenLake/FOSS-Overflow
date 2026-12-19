@@ -1,50 +1,14 @@
+// Dates for the 26-27 edition are not yet finalised; phases follow the
+// program brochure. Fill the `date` fields once the schedule is announced.
 export const timelineData = [
-	{
-		title: "Event Inauguration",
-		date: '19 Jan, 2026',
-	},
-	{
-		title: 'Application Period Starts',
-		date: '20 Jan, 2026',
-	},
-	{
-		title: 'Application Period Ends',
-		date: '30 Jan, 2026',
-	},
-	{
-		title: "Annoncement of Selected Mentees",
-		date: '31 Jan, 2026',
-	},
-	{
-		title: "Bonding Period Starts",
-		date: '1 Feb, 2026',
-	},
-	{
-		title: 'Bonding Period Ends',
-		date: '3 Feb, 2026',
-	},
-	{
-		title: 'Coding Period Start',
-		date: '4 Feb, 2026',
-	},
-	{
-		title: 'Mid Evaluations',
-		date: '22 Feb, 2026',
-	},
-	{
-		title: 'Mid Evaluations Results',
-		date: '24 Feb, 2026',
-	},
-	{
-		title: 'Coding Period Ends',
-		date: '18 Mar, 2026',
-	},
-	{
-		title: 'Final Evaluation Submission',
-		date: '18 Mar, 2026',
-	},
-	{
-		title: 'Results Announced',
-		date: '20 Mar, 2026',
-	},
+	{ title: 'Event Inauguration', date: 'TBA' },
+	{ title: 'Application Period Starts', date: 'TBA' },
+	{ title: 'Application Period Ends', date: 'TBA' },
+	{ title: 'Announcement of Selected Mentees', date: 'TBA' },
+	{ title: 'Bonding Period Starts', date: 'TBA' },
+	{ title: 'Bonding Period Ends', date: 'TBA' },
+	{ title: 'Coding Period Starts', date: 'TBA' },
+	{ title: 'Mid Evaluations', date: 'TBA' },
+	{ title: 'Mid Evaluation Results', date: 'TBA' },
+	{ title: 'Coding Period Ends', date: 'TBA' },
 ];

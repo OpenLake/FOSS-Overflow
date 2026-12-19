@@ -1,7 +1,7 @@
 ---
 title: My Journey Contributing to Leaderboard Pro (FOSS-OVERFLOW 2025-26)
 author: Sujal Som
-date: '29/03/2026'
+date: '2026-03-29'
 ---
 
 # Project Idea 💡

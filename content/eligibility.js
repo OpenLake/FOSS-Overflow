@@ -15,6 +15,6 @@ export const eligibilityData = [
 	{
 		title: 'Time',
 		description:
-			'You must be able to devote 30 hours per week during the 4-week long coding period.',
+			'You must be able to devote around 30 hours per week during the 8-week coding period.',
 	},
 ];

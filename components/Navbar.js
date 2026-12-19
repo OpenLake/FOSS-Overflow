@@ -15,10 +15,8 @@ function NavLink() {
         (<nav className={`${styles.navbar} z-50`}>
             <div className={styles.navbar__left}>
 				<Link href="/" className={styles.navbar__logo}>
-
-                    <Image src={logo} height={60} width={140} alt="Logo Navigation" />
-
-                </Link>
+					<Image src={logo} height={60} width={140} alt="FOSS Overflow" />
+				</Link>
 			</div>
             <div className={styles.navbar__right}>
 				<div

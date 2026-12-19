@@ -46,7 +46,7 @@ export default function Post({ post }) {
 			</Head>
 			<article className="markdown prose lg:prose-xl mx-auto mt-12 px-4">
 				<h1>{post.title}</h1>
-				<p className="text-gray-700">
+				<p className="text-[color:var(--muted)]">
 					{post.author && <>by {post.author}</>}
 					{' — '}
 					{displayDate(post.date)}

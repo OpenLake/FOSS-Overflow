@@ -42,52 +42,52 @@ export default function Sponshorship() {
 				</div>
 				<div className="md:flex items-center mt-[-12] hidden justify-center">
 					{/* Three boxes at the bottom */}
-					<div className="w-2/3 py-3 md:w-1/4 z-40 border-b-[0.25rem] border-b-[#28A9E2] bg-gradient-to-r from-blue-100 to-blue-200 rounded mx-auto md:mx-2">
+					<div className="w-2/3 py-3 md:w-1/4 z-40 border-b-[0.25rem] border-b-[#28A9E2] bg-navy/60 rounded mx-auto md:mx-2">
 						<div className="md:flex flex-row md:mx-2 mx-1 md:my-4 my-2">
 							<div className="align-middle my-auto items-center">
-								<div className="bg-blue-400 font-semibold rounded-full text-center w-fit px-2 py-3 md:px-4 md:py-4 border align-middle my-auto items-center border-sky-500 mx-auto md:mx-8 ">
+								<div className="bg-electric/25 text-neoncyan font-semibold rounded-full text-center w-fit px-2 py-3 md:px-4 md:py-4 border align-middle my-auto items-center border-neoncyan/40 mx-auto md:mx-8 ">
 									50+
 								</div>
 							</div>
 							<div>
-								<div className="text-black mb-2 text-sm md:text-[18px] font-normal">
+								<div className="text-white mb-2 text-sm md:text-[18px] font-normal">
 									Mentees Selected
 								</div>
-								<div className="text-gray-700 text-sm md:text-[1rem] font-normal">
+								<div className="text-[color:var(--muted)] text-sm md:text-[1rem] font-normal">
 									Aspiring individuals chosen for mentorship.
 								</div>
 							</div>
 						</div>
 					</div>
-					<div className="w-2/3 py-3 md:w-1/4 z-40 border-b-[0.25rem] border-b-[#28A9E2] bg-gradient-to-r from-blue-100 to-blue-200 rounded mx-auto md:mx-2">
+					<div className="w-2/3 py-3 md:w-1/4 z-40 border-b-[0.25rem] border-b-[#28A9E2] bg-navy/60 rounded mx-auto md:mx-2">
 						<div className="md:flex flex-row md:mx-2 mx-1 md:my-4 my-2">
 							<div className="align-middle my-auto items-center">
-								<div className="bg-blue-400 font-semibold rounded-full text-center w-fit px-3 py-2 md:px-4 md:py-4 border align-middle my-auto items-center border-sky-500 mx-auto md:mx-8 ">
+								<div className="bg-electric/25 text-neoncyan font-semibold rounded-full text-center w-fit px-3 py-2 md:px-4 md:py-4 border align-middle my-auto items-center border-neoncyan/40 mx-auto md:mx-8 ">
 									20+
 								</div>
 							</div>
 							<div>
-								<div className="text-black mb-2 text-sm md:text-[18px] font-normal">
+								<div className="text-white mb-2 text-sm md:text-[18px] font-normal">
 									Guiding Mentors
 								</div>
-								<div className="text-gray-700 text-sm md:text-[1rem] font-normal">
+								<div className="text-[color:var(--muted)] text-sm md:text-[1rem] font-normal">
 									Experienced mentors providing guidance to the community.
 								</div>
 							</div>
 						</div>
 					</div>
-					<div className="w-2/3 py-3 md:w-1/4 z-40 border-b-[0.25rem] border-b-[#28A9E2] bg-gradient-to-r from-blue-100 to-blue-200 rounded mx-auto md:mx-2">
+					<div className="w-2/3 py-3 md:w-1/4 z-40 border-b-[0.25rem] border-b-[#28A9E2] bg-navy/60 rounded mx-auto md:mx-2">
 						<div className="md:flex flex-row md:mx-2 mx-1 md:my-4 my-2">
 							<div className="align-middle my-auto items-center">
-								<div className="bg-blue-400 font-semibold rounded-full text-center w-fit px-3 py-2 md:px-4 md:py-4 border align-middle my-auto items-center border-sky-500 mx-auto md:mx-8 ">
+								<div className="bg-electric/25 text-neoncyan font-semibold rounded-full text-center w-fit px-3 py-2 md:px-4 md:py-4 border align-middle my-auto items-center border-neoncyan/40 mx-auto md:mx-8 ">
 									40+
 								</div>
 							</div>
 							<div>
-								<div className="text-black mb-2 text-sm md:text-[18px] font-normal">
+								<div className="text-white mb-2 text-sm md:text-[18px] font-normal">
 									Projects Completed
 								</div>
-								<div className="text-gray-700 text-sm md:text-[1rem] font-normal">
+								<div className="text-[color:var(--muted)] text-sm md:text-[1rem] font-normal">
 									Innovative projects successfully undertaken by our community.
 								</div>
 							</div>
@@ -95,7 +95,7 @@ export default function Sponshorship() {
 					</div>
 				</div>
 
-				<div class="text-center text-gray-600 text-2xl md:text-6xl font-medium md:mt-12 mt-4 font-serif">
+				<div className="text-center text-white text-2xl md:text-6xl font-bold md:mt-12 mt-4 font-display">
 					Meet Our Speakers
 				</div>
 				<div className="flex md:mx-48 justify-evenly items-center align-middle">

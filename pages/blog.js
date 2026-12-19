@@ -14,7 +14,9 @@ export async function getStaticProps() {
 }
 
 export default function Blog({ allPosts }) {
-	const years = allPosts.map(post => new Date(post.date).getFullYear());
+	const years = allPosts
+		.map(post => new Date(post.date).getFullYear())
+		.filter(year => !Number.isNaN(year));
 	const uniqueYears = ['All', ...new Set(years)];
 
 	const [selectedYear, setSelectedYear] = useState('All');
@@ -38,7 +40,9 @@ export default function Blog({ allPosts }) {
 							key={year}
 							onClick={() => setSelectedYear(year)}
 							className={`p-2 rounded-lg w-48 my-5 ${
-								year === selectedYear ? 'bg-blue-75 text-white' : 'bg-gray-200'
+								year === selectedYear
+									? 'btn-primary'
+									: 'panel text-[color:var(--muted)]'
 							}`}
 						>
 							{year}
@@ -53,10 +57,10 @@ export default function Blog({ allPosts }) {
 								href="/blog/2021/[slug]"
 								as={`/blog/2021/${post.slug}`}
 								passHref
-								className="block shadow-sm bg-white p-4 rounded-lg text-xl"
+								className="block panel p-4 rounded-lg text-xl text-white no-underline transition-colors hover:border-neoncyan/50"
 							>
 								{post.title}
-								<div className="text-gray-500 text-base">
+								<div className="text-[color:var(--muted)] text-base">
 									by {post.author} - {displayDate(post.date)}
 								</div>
 							</Link>

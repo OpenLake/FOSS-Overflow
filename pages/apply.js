@@ -8,7 +8,7 @@ export default function Apply() {
 				<title>Apply | FOSS Overflow</title>
 			</Head>
 			<div className="prose lg:prose-xl mx-auto px-4 mt-8">
-				<h4 className="text-gray-800">How to apply?</h4>
+				<h4>How to apply?</h4>
 				<ul>
 					<li>
 						The participants should write a maximum of 2 proposals for the
@@ -28,25 +28,18 @@ export default function Apply() {
 					</li>
 				</ul>
 
-				<div className="mx-auto max-w-max">
+				<div className="flex flex-wrap items-center justify-center gap-4 not-prose">
 					<a
-						className="w-max block bg-blue-700 no-underline text-white text-xl py-4 px-10 rounded-full focus-visible:ring-2 hover:ring-2 ring-blue-800 ring-offset-2 my-5 mx-5"
+						className="btn-ghost no-underline text-lg py-3.5 px-9 rounded-full"
 						target="_blank"
 						rel="noreferrer noopener"
 						href="https://discord.gg/xPR5ZuGWP2"
 					>
 						Join Discord
 					</a>
-				</div>
-				<div className="mx-auto max-w-max">
-					<a
-						className="w-max block bg-blue-700 no-underline text-white text-xl py-4 px-10 rounded-full focus-visible:ring-2 hover:ring-2 ring-blue-800 ring-offset-2 my-5 mx-5"
-						target="_blank"
-						rel="noreferrer noopener"
-						href=""
-					>
-						Appilcations Open Soon
-					</a>
+					<span className="btn-ghost opacity-60 cursor-default text-lg py-3.5 px-9 rounded-full">
+						Applications open soon
+					</span>
 				</div>
 
 				{/* <iframe

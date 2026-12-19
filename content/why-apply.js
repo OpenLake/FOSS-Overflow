@@ -1,38 +1,47 @@
-import { CheckBadgeIcon, ComputerDesktopIcon, CurrencyDollarIcon, GlobeAltIcon, UserGroupIcon } from '@heroicons/react/24/outline';
-import { CommandLineIcon } from '@heroicons/react/24/outline';
+import {
+	AcademicCapIcon,
+	UserGroupIcon,
+	TrophyIcon,
+	GlobeAltIcon,
+	LightBulbIcon,
+	GiftIcon,
+} from '@heroicons/react/24/outline';
 
 export const whyApplyData = [
 	{
-		title: 'Connections',
+		title: 'Learning & skill development',
+		icon: AcademicCapIcon,
+		description:
+			'A hands-on platform for aspiring developers to learn, grow, and gain real experience in open-source software development.',
+	},
+	{
+		title: 'Community building',
+		icon: UserGroupIcon,
+		description:
+			'Connect with passionate, like-minded people and collaborate inside a vibrant open-source community.',
+	},
+	{
+		title: 'Preparation for prestigious programs',
+		icon: TrophyIcon,
+		description:
+			'Guided mentorship to become a strong candidate for GSoC, Linux Foundation Mentorship, and Outreachy.',
+	},
+	{
+		title: 'Real-world impact',
 		icon: GlobeAltIcon,
 		description:
-			'Make new like minded connections who are enthusiastic about open source.',
+			'Work on projects that reach real users, organisations, and the broader tech community.',
+	},
+	{
+		title: 'Collaboration & mentorship',
+		icon: LightBulbIcon,
+		description:
+			'One-on-one guidance from experienced contributors and past GSoC participants to build high-quality software.',
 	},
 	{
 		title: 'Perks',
-		icon: CurrencyDollarIcon,
+		icon: GiftIcon,
 		description:
-			'Receive a cash award worth ₹5,000, awesome goodies, and certificates.',
-	},
-	{
-		title: 'Mentorship',
-		icon: CommandLineIcon,
-		description: 'Get mentored by past GSoC students and regular open source contributors.',
-	},
-	{
-		title: 'Preparedness for GSoC 2025',
-		icon: CheckBadgeIcon,
-		description: 'Get prepared for Google Summer of Code, Linux Foundation Mentorship, and Outreachy',
-	},
-	{
-		title: 'Real-life projects',
-		icon: ComputerDesktopIcon,
-		description: 'Get to work on projects that will be used by real people and colleges',
-	},
-	{
-		title: 'Collaboration',
-		icon: UserGroupIcon,
-		description:
-			'Learn to collaborate and build sophisticated software with your mentors.',
+			'Earn stipends, exclusive FOSS Overflow merchandise, and official certificates recognising your work.',
 	},
 ];

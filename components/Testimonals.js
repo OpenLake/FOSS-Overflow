@@ -68,7 +68,7 @@ const Card = ({ img, message, author }) => {
 				alignItems: 'center',
 				flexDirection: 'column',
 				textAlign: 'center',
-				color: 'gray',
+				color: '#93a4c9',
 			}}
 		>
 			<Avatar

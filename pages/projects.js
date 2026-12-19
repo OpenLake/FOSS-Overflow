@@ -7,7 +7,7 @@ import { LinkIcon } from '@heroicons/react/24/outline';
 function ExternalLink({ href, children, useIcon = true }) {
 	return (
 		<a
-			className="text-blue-500 hover:text-blue-700 inline-flex items-center gap-1"
+			className="text-neoncyan hover:text-white inline-flex items-center gap-1"
 			href={href}
 			target="_blank"
 			rel="noopener noreferrer"
@@ -21,7 +21,7 @@ function ListOfLinks({ links, children }) {
 	if (!links) return null;
 	return (
 		<div className="flex gap-2 mt-2">
-			<span className="text-base text-gray-800">{children} </span>
+			<span className="text-base text-[color:var(--muted)]">{children} </span>
 			{Object.keys(links).map(key => (
 				<ExternalLink href={links[key]} key={key} useIcon={false}>
 					{key}
@@ -64,12 +64,12 @@ export default function Projects() {
 						placeholder="Search by title..."
 						value={searchTerm}
 						onChange={handleSearchChange}
-						className="border border-gray-300 p-2 w-full rounded-md focus:outline-none focus:border-blue-500 transition-all duration-300"
+						className="bg-navy/40 text-white placeholder:text-slate-500 border border-[color:var(--line)] p-2 w-full rounded-md focus:outline-none focus:border-neoncyan transition-all duration-300"
 					/>
 					{searchTerm && (
 						<button
 							onClick={() => setSearchTerm('')}
-							className="absolute top-1/2 right-3 transform -translate-y-1/2 text-gray-500 hover:text-gray-700 cursor-pointer"
+							className="absolute top-1/2 right-3 transform -translate-y-1/2 text-slate-400 hover:text-white cursor-pointer"
 						>
 							&#x2715;
 						</button>
@@ -79,7 +79,7 @@ export default function Projects() {
 					<select
 						value={selectedFilter}
 						onChange={handleFilterChange}
-						className="border border-gray-300 p-2 rounded-md w-full appearance-none focus:outline-none focus:border-blue-500 transition-all duration-300"
+						className="bg-navy text-white border border-[color:var(--line)] p-2 rounded-md w-full appearance-none focus:outline-none focus:border-neoncyan transition-all duration-300"
 					>
 						<option value="">Filter by Tag</option>
 						<option value="">None</option>
@@ -92,7 +92,7 @@ export default function Projects() {
 						<option value="mysql">MySQL</option>
 						<option value="javascript">Javascript</option>
 					</select>
-					<div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700">
+					<div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-400">
 						<svg
 							className="fill-current h-4 w-4"
 							xmlns="http://www.w3.org/2000/svg"
@@ -107,10 +107,14 @@ export default function Projects() {
 						href={item.url}
 						target="_blank"
 						key={item.title}
-						className="flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300 bg-white p-4 rounded-md"
+						className="flex flex-col panel p-4 transition-colors duration-300 hover:border-neoncyan/50"
 					>
-						<h2 className="text-lg lg:text-xl mb-2">{item.title}</h2>
-						<p className="flex-1 text-base text-gray-800">{item.description}</p>
+						<h2 className="text-lg lg:text-xl mb-2 font-display font-semibold text-white">
+							{item.title}
+						</h2>
+						<p className="flex-1 text-base text-[color:var(--muted)]">
+							{item.description}
+						</p>
 						<div className="flex gap-3 mt-2">
 							{item.wiki && <ExternalLink href={item.wiki}>Wiki</ExternalLink>}
 							{item.github && (
@@ -124,7 +128,7 @@ export default function Projects() {
 								{item.tags.map(tag => (
 									<span
 										key={tag}
-										className="bg-gray-200 text-gray-700 px-2 py-1 rounded-md text-sm"
+										className="bg-electric/15 text-neoncyan border border-[color:var(--line)] px-2 py-1 rounded-md text-sm"
 									>
 										{tag}
 									</span>

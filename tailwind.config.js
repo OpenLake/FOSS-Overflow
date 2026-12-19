@@ -8,17 +8,18 @@ module.exports = {
 	theme: {
 		extend: {
 			fontFamily: {
-				sans: ['Inter var', 'sans-serif'],
+				sans: ['Inter', 'sans-serif'],
+				display: ['Chakra Petch', 'Inter', 'sans-serif'],
+				mono: ['JetBrains Mono', 'monospace'],
+			},
+			colors: {
+				ink: '#03040a',
+				navy: '#0a1430',
+				electric: '#1e50e6',
+				neoncyan: '#37c7ff',
+				neonviolet: '#8b5cf6',
 			},
 		},
-		extend: {
-			colors: {
-			  blue: {
-				75: '#2563eb',
-			  },
-			}
-		  },
-	  
 	},
 	plugins: [require('@tailwindcss/typography')],
 };

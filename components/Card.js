@@ -1,15 +1,13 @@
 export function Card({ icon: Icon, title, children }) {
 	return (
-		<div>
-			<div>
-				<span className="flex items-center justify-center h-12 w-12 rounded-md bg-blue-800">
-					<Icon className="text-white w-6" />
-				</span>
-			</div>
-			<div className="mt-6">
-				<dt className="text-lg font-medium">{title}</dt>
-				<dd className="mt-2 text-base text-blue-900">{children}</dd>
-			</div>
+		<div className="panel p-6 transition-colors hover:border-neoncyan/50">
+			<span className="flex items-center justify-center h-12 w-12 rounded-lg bg-electric/20 border border-neoncyan/30">
+				<Icon className="text-neoncyan w-6" />
+			</span>
+			<dt className="mt-5 text-lg font-display font-semibold text-white">
+				{title}
+			</dt>
+			<dd className="mt-2 text-base text-[color:var(--muted)]">{children}</dd>
 		</div>
 	);
 }

@@ -1,10 +1,15 @@
 import Head from 'next/head';
+import dynamic from 'next/dynamic';
 import NavLink from 'components/Navbar';
 import '../styles/globals.css';
 import 'slick-carousel/slick/slick.css';
 import 'slick-carousel/slick/slick-theme.css';
 import 'react-responsive-carousel/lib/styles/carousel.min.css';
 import 'react-vertical-timeline-component/style.min.css';
+
+const ParticleRays = dynamic(() => import('../components/ParticleRays'), {
+	ssr: false,
+});
 
 const title = 'FOSS Overflow';
 const description =
@@ -23,6 +28,13 @@ function MyApp({ Component, pageProps }) {
 				<meta property="og:type" content="website" />
 				<meta name="twitter:card" content="summary" />
 			</Head>
+			<div aria-hidden className="fixed inset-0 -z-10 pointer-events-none">
+				<ParticleRays
+					color="#1e50e6"
+					particleColor="#37c7ff"
+					lightMode={false}
+				/>
+			</div>
 			<NavLink />
 			<Component {...pageProps} />
 		</>

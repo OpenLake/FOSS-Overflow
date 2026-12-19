@@ -2,16 +2,223 @@
 @tailwind components;
 @tailwind utilities;
 
-/* @reference theme; */
-
-body {
-	@apply bg-blue-50;
+:root {
+	--ink: #03040a;
+	--navy: #0a1430;
+	--blue: #1e50e6;
+	--cyan: #37c7ff;
+	--violet: #8b5cf6;
+	--text: #e9eefc;
+	--muted: #93a4c9;
+	--line: rgba(140, 170, 230, 0.14);
 }
 
-.card {
-	@apply shadow-sm bg-white p-4 rounded-lg;
+body {
+	background-color: var(--ink);
+	color: var(--text);
+	font-family: 'Inter', sans-serif;
+}
+
+.font-display {
+	font-family: 'Chakra Petch', 'Inter', sans-serif;
+}
+
+.font-mono-accent {
+	font-family: 'JetBrains Mono', monospace;
+}
+
+/* Hero sits over the page-wide ParticleRays background (see _app.js) */
+.hero-wave {
+	position: relative;
+}
+
+.wave-line {
+	filter: drop-shadow(0 0 10px rgba(55, 199, 255, 0.5));
+}
+
+.particle-rays {
+	display: block;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+}
+
+/* --- Reusable surfaces --- */
+.panel {
+	background: linear-gradient(180deg, rgba(16, 28, 66, 0.55), rgba(8, 15, 38, 0.55));
+	border: 1px solid var(--line);
+	border-radius: 14px;
+	backdrop-filter: blur(6px);
+}
+
+/* --- Flex-accordion carousel (FlexAccordion.js) --- */
+.fa {
+	display: flex;
+	gap: 12px;
+	height: clamp(220px, 26vw, 280px);
+}
+
+.fa-panel {
+	position: relative;
+	flex: 1 1 0;
+	min-width: 0;
+	overflow: hidden;
+	border: 1px solid var(--line);
+	border-radius: 14px;
+	background: linear-gradient(180deg, rgba(16, 28, 66, 0.5), rgba(8, 15, 38, 0.4));
+	cursor: pointer;
+	transition: flex-grow 0.5s ease, border-color 0.4s ease;
+}
+
+.fa-panel:hover,
+.fa-panel:focus-within,
+.fa-panel--default {
+	flex-grow: 4;
+	border-color: rgba(55, 199, 255, 0.5);
+}
+
+/* collapse the default panel once another is hovered/focused */
+.fa:hover .fa-panel--default:not(:hover),
+.fa:focus-within .fa-panel--default:not(:focus-within) {
+	flex-grow: 1;
+	border-color: var(--line);
+}
+
+.fa-panel:focus-visible {
+	outline: 2px solid var(--cyan);
+	outline-offset: 2px;
+}
+
+.fa-inner {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 28px 24px;
+}
+
+.fa-figure {
+	font-family: 'JetBrains Mono', monospace;
+	font-size: 2rem;
+	font-weight: 700;
+	line-height: 1;
+	white-space: nowrap;
+	transition: font-size 0.4s ease;
+	background: linear-gradient(90deg, var(--cyan), var(--blue));
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+
+.fa-panel:hover .fa-figure,
+.fa-panel:focus-within .fa-figure,
+.fa-panel--default .fa-figure {
+	font-size: 3.25rem;
+}
+
+.fa:hover .fa-panel--default:not(:hover) .fa-figure,
+.fa:focus-within .fa-panel--default:not(:focus-within) .fa-figure {
+	font-size: 2rem;
+}
+
+.fa-title {
+	font-family: 'Chakra Petch', 'Inter', sans-serif;
+	font-weight: 600;
+	font-size: clamp(1.05rem, 1.4vw, 1.35rem);
+	line-height: 1.2;
+	color: #fff;
+	margin-top: 0.6rem;
+}
+
+.fa-detail {
+	margin-top: 0.7rem;
+	max-width: 44ch;
+	font-size: 1rem;
+	line-height: 1.6;
+	color: var(--muted);
+	opacity: 0;
+	transform: translateY(8px);
+	transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.fa-panel:hover .fa-detail,
+.fa-panel:focus-within .fa-detail,
+.fa-panel--default .fa-detail {
+	opacity: 1;
+	transform: none;
+}
+
+.fa:hover .fa-panel--default:not(:hover) .fa-detail,
+.fa:focus-within .fa-panel--default:not(:focus-within) .fa-detail {
+	opacity: 0;
+}
+
+@media (max-width: 640px) {
+	.fa {
+		flex-direction: column;
+		height: auto;
+	}
+	.fa-panel,
+	.fa-panel--default {
+		flex: none;
+	}
+	.fa-inner {
+		position: static;
+	}
+	.fa-detail {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.fa-panel,
+	.fa-detail {
+		transition: none;
+	}
+}
+
+.section-label {
+	font-family: 'JetBrains Mono', monospace;
+	letter-spacing: 0.3em;
+	text-transform: uppercase;
+	font-size: 0.72rem;
+	color: var(--cyan);
+}
+
+.btn-primary {
+	background: linear-gradient(90deg, var(--blue), var(--cyan));
+	color: #04142e;
+	font-weight: 700;
+}
+.btn-primary:hover {
+	filter: brightness(1.08);
+}
+
+.btn-ghost {
+	border: 1px solid var(--line);
+	color: var(--text);
+}
+.btn-ghost:hover {
+	border-color: rgba(55, 199, 255, 0.6);
+	color: var(--cyan);
 }
 
 .markdown img {
 	@apply mx-auto;
+}
+
+/* Keep long-form prose (blog, apply, projects) readable on the dark theme */
+.prose {
+	color: var(--text);
+}
+.prose :where(h1, h2, h3, h4, strong) {
+	color: #fff;
+}
+.prose :where(a) {
+	color: var(--cyan);
+}
+.prose :where(blockquote, li, p) {
+	color: #cdd8f3;
 }

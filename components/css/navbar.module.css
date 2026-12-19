@@ -3,11 +3,12 @@
   justify-content: center;
   align-items: center;
   padding: 1rem;
-  background-color: #eff6ff;
+  background-color: rgba(3, 4, 10, 0.75);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(140, 170, 230, 0.14);
   height: 5rem;
   position: sticky;
   top: 0;
-  margin-top: 0.98 rem;
   gap: 4rem;
 }
 
@@ -17,13 +18,14 @@
 }
 
 .navbar__logo {
-  /* font-size: 1.2rem; */
-  /* font-weight: bold; */
-  /* height: 1rem; */
-  /* width: auto; */
   text-decoration: none;
   margin-right: 0.5rem;
   color: #333;
+}
+
+/* logo.png's "Overflow" is black; render the mark white so it reads on the dark bar */
+.navbar__logo img {
+  filter: brightness(0) invert(1);
 }
 
 .navbar__company-name {
@@ -55,19 +57,18 @@
 
 .navbar__link {
   text-decoration: none;
-  /* color: #333; */
   margin-right: 1rem;
   display: inline-block;
-  color: #2563eb;
-  transition: color 0.5s;
+  color: #93a4c9;
+  transition: color 0.3s;
 }
 
 .navbar__link:hover {
-  color: rgba(0, 0, 0, 1);
+  color: #37c7ff;
 }
 
 .navbar__link.active {
-  color: rgba(0, 0, 0, 1);
+  color: #ffffff;
 }
 
 .navbar__button {
@@ -110,7 +111,7 @@
   width: 25px;
   height: 3px;
   margin: 5px;
-  background-color: black;
+  background-color: #e9eefc;
   transition: transform 0.3s ease-in-out;
 }
 
@@ -143,7 +144,9 @@
     position: absolute;
     top: calc(75% + 2rem); /* Adjust the offset as needed */
     right: calc(50% + 0rem);
-    background-color: #eff6ff;
+    background-color: rgba(10, 20, 48, 0.97);
+    border: 1px solid rgba(140, 170, 230, 0.14);
+    border-radius: 10px;
     padding: 1rem;
     /* z-index: ; */
   }
